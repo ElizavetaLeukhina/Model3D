@@ -1,0 +1,11 @@
+{
+  "input": {"file_name":"DepthMap_10.dat"},
+  "output": {"file_name":"surface.obj", "format":"obj",
+             "image":"lambert.bmp", "size":800},
+  "reflection_model": {
+    "name":"lambert", "ambient":0.07, "diffuse":0.66,
+    "specular":0.42, "power":64, "roughness":0.32, "F0":0.1
+  },
+  "light": {"direction":[-0.45,0.55,1], "intensity":1},
+  "camera": {"direction":[0,0,1]}
+}
